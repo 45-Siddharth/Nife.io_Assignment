@@ -8,7 +8,16 @@ const userRoutes = require("./src/routes/userRoutes");
 const app = express();
 const PORT = process.env.PORT || 5000;
 
-app.use(cors());
+app.use(cors({
+  origin: [
+    "http://localhost:5173",       // local dev
+    "https://se-cur3.netlify.app"  // deployed frontend
+  ],
+  methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
+  allowedHeaders: ["Content-Type", "Authorization"],
+  credentials: true
+}));
+app.options("*", cors()); // preflight support
 app.use(bodyParser.json());
 
 // Initialize DB + Start server

@@ -193,7 +193,7 @@ Authorization: Bearer <JWT_TOKEN>
 ## 📄 Assignment Details
 
 **Project:** JWT Token Implementation and Verification (Full Stack)  
-**Company:** [Nife.io]  
+**Company:** [Nife.io] 
 **Submission Date:** November 7, 2025  
 **Role:** Full Stack Developer
 
